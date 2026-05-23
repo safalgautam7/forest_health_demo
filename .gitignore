@@ -1,0 +1,27 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+
+# Build artifacts
+build/
+dist/
+*.tmp
+
+# IDE/editor directories
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
